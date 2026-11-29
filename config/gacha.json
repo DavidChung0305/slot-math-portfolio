@@ -1,0 +1,6 @@
+{
+  "base_rate": 0.006,
+  "soft_pity_start": 74,
+  "soft_pity_step": 0.06,
+  "hard_pity": 90
+}
